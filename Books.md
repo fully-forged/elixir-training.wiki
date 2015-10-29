@@ -19,3 +19,7 @@
 
 - Joseph Wilk - defmacro (Mastering macros) ([link](https://leanpub.com/defmacro))
 - Chris McCord - Metaprogramming Elixir ([link](https://pragprog.com/book/cmelixir/metaprogramming-elixir))
+
+# Phoenix
+
+- Chris McCord, Bruce Tate, Jose Valim - Programming Phoenix ([link](https://pragprog.com/book/phoenix/programming-phoenix))
